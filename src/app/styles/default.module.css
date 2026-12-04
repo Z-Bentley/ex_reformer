@@ -38,6 +38,7 @@
     radial-gradient(800px 500px at 90% 20%, rgba(255, 59, 59, 0.12), transparent 65%),
     linear-gradient(180deg, var(--bg-blue), var(--bg-blue-dark));
   color: var(--text-main);
+  min-height: 100vh;
 }
 
 /* =========================================================
@@ -1102,5 +1103,146 @@
   /* 6. Strip away row selection highlights */
   .selectedRow {
     background-color: transparent !important;
+  }
+}
+/* =========================================================
+   SDR ROUTE & DRIVER WORKSPACE
+   ========================================================= */
+.sdrPage {
+  padding-bottom: 2.5rem;
+}
+
+.sdrSection {
+  margin: 20px 0;
+}
+
+.sdrPanel {
+  margin: 0;
+}
+
+.addRouteForm {
+  display: flex;
+  gap: 12px;
+  flex-wrap: wrap;
+  align-items: center;
+}
+
+.sdrFormInput {
+  flex: 1 1 200px;
+  width: auto;
+}
+
+.sdrWorkspace {
+  display: grid;
+  grid-template-columns: minmax(0, 2fr) minmax(240px, 1fr);
+  gap: 20px;
+  align-items: start;
+}
+
+.routeList {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.routeItem {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 8px 10px;
+  margin-bottom: 8px;
+  border-radius: 10px;
+  border: 1px solid rgba(58, 168, 255, 0.22);
+  background: rgba(5, 15, 31, 0.55);
+  transition: all 0.15s ease;
+}
+
+.routeItemDragOver {
+  border: 1px dashed var(--green);
+  background: var(--green-soft);
+  box-shadow: 0 0 14px rgba(26, 255, 106, 0.22);
+}
+
+.routeInput {
+  font-weight: 700;
+  flex: 1.3 1 190px;
+  width: auto;
+}
+
+.driverInput {
+  flex: 1 1 150px;
+  width: auto;
+}
+
+.routeSeparator {
+  color: var(--blue);
+  font-weight: 800;
+  user-select: none;
+}
+
+.deleteRouteButton {
+  padding: 6px 10px;
+  border-radius: 8px;
+  border: 1px solid var(--red);
+  background: var(--red-soft);
+  color: var(--text-main);
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.driversHint {
+  margin: 0 0 12px;
+  font-size: 0.85rem;
+  color: var(--text-muted);
+}
+
+.driversList {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.driverChip {
+  padding: 8px 12px;
+  border-radius: 10px;
+  border: 1px solid rgba(58, 168, 255, 0.35);
+  background: linear-gradient(
+    180deg,
+    rgba(58, 168, 255, 0.14),
+    rgba(5, 15, 31, 0.75)
+  );
+  color: var(--text-main);
+  font-weight: 600;
+  cursor: grab;
+  user-select: none;
+  box-shadow: var(--shadow-soft);
+}
+
+.driverChipDragging {
+  border: 1px solid var(--green);
+  background: var(--green-soft);
+}
+
+.copiedRouteText {
+  font-weight: bold;
+}
+
+.copiedSummaryList {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.copiedSummaryItem {
+  list-style: none;
+  margin-bottom: 16px;
+}
+
+@media (max-width: 768px) {
+  .sdrWorkspace {
+    grid-template-columns: 1fr;
   }
 }

@@ -1,0 +1,90 @@
+{
+  "Routes": [
+    {
+      "Route": "CVG53 / LUK60 / CVG09 / CVG44 / CVG70",
+      "DefaultDriver": "J. McNulty"
+    },
+    {
+      "Route": "LUK51 / PUD550",
+      "DefaultDriver": "T. Downs"
+    },
+    {
+      "Route": "LUK59",
+      "DefaultDriver": "T. Poole"
+    },
+    {
+      "Route": "HAO59",
+      "DefaultDriver": "M. Diallo"
+    },
+    {
+      "Route": "FFT59",
+      "DefaultDriver": "B. Perry"
+    },
+    {
+      "Route": "AXV59",
+      "DefaultDriver": "M. Pernell"
+    },
+    {
+      "Route": "CVG59 / PUD706",
+      "DefaultDriver": "D. Jones"
+    },
+    {
+      "Route": "CVG52 / PUD548",
+      "DefaultDriver": "F. Klein"
+    },
+    {
+      "Route": "IF184 / IF284",
+      "DefaultDriver": "S. Peterson"
+    },
+    {
+      "Route": "IF997 / IF897",
+      "DefaultDriver": "J. Bedinghaus"
+    },
+    {
+      "Route": "IF013 / IF018",
+      "DefaultDriver": "M. Fugman"
+    },
+    {
+      "Route": "IF015 / IF014",
+      "DefaultDriver": "D. Walker-Edmondson"
+    }
+  ],
+  "Drivers": [
+    {
+      "Name": "J. McNulty"
+    },
+    {
+      "Name": "T. Downs"
+    },
+    {
+      "Name": "T. Poole"
+    },
+    {
+      "Name": "M. Diallo"
+    },
+    {
+      "Name": "B. Perry"
+    },
+    {
+      "Name": "M. Pernell"
+    },
+    {
+      "Name": "D. Jones"
+    },
+    {
+      "Name": "F. Klein"
+    },
+    {
+      "Name": "S. Peterson"
+    },
+    {
+      "Name": "J. Bedinghaus"
+    },
+    {
+      "Name": "M. Fugman"
+    },
+    {
+      "Name": "D. Walker-Edmondson"
+    }
+  ]
+}
