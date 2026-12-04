@@ -2,12 +2,9 @@
 import React, { useState } from "react";
 import styles from "../styles/default.module.css";
 import Link from "next/link";
-
 import sdr from "../../../public/data/sdrTruckRoutes.json";
 
 export default function SDR() {
-    const [newRoute, setNewRoute] = useState("");
-    const [newDriver, setNewDriver] = useState("");
     const [routesData, setRoutesData] = useState(() =>
         sdr.Routes.map((item, index) => ({
         id: index + 1,
@@ -15,11 +12,16 @@ export default function SDR() {
         driver: item.DefaultDriver,
         }))
     );
-    const [dragOverId, setDragOverId] = useState(null);
-    const [draggingDriver, setDraggingDriver] = useState(null);
-    const [driversList, setDriversList] = useState(() =>
-        sdr.Drivers.map((d) => d.Name)
-    );
+
+  const [driversList, setDriversList] = useState(() =>
+    sdr.Drivers.map((d) => d.Name)
+  );
+
+  const [newRoute, setNewRoute] = useState("");
+  const [newDriver, setNewDriver] = useState("");
+  const [driverNameInput, setDriverNameInput] = useState("");
+  const [dragOverId, setDragOverId] = useState(null);
+  const [draggingDriver, setDraggingDriver] = useState(null);
 
     const handleRowChange = (id, field, value) => {
         setRoutesData((prev) =>
@@ -53,6 +55,18 @@ export default function SDR() {
 
         setNewRoute("");
         setNewDriver("");
+    };
+
+    const handleAddDriverSubmit = (e) => {
+        e.preventDefault();
+        const trimmedName = driverNameInput.trim();
+        if (!trimmedName) return;
+
+        if (!driversList.includes(trimmedName)) {
+            setDriversList((prev) => [...prev, trimmedName]);
+        }
+
+        setDriverNameInput("");
     };
 
     // Drag-and-Drop Handlers
@@ -119,9 +133,10 @@ export default function SDR() {
                 const inputs = Array.from(li.querySelectorAll("input"));
                 const spans = Array.from(li.querySelectorAll("span"));
 
-                // After replacing inputs with spans: spans[0] = route, spans[1] = ":", spans[2] = driver
-                const routeText = (inputs[0]?.value ?? spans[0]?.textContent)?.trim() || "--";
-                const driverText = (inputs[1]?.value ?? spans[2]?.textContent)?.trim() || "--";
+                const routeText =
+                (inputs[0]?.value ?? spans[0]?.textContent)?.trim() || "--";
+                const driverText =
+                (inputs[1]?.value ?? spans[2]?.textContent)?.trim() || "--";
 
                 plainLines.push(`${routeText}: ${driverText}`);
 
@@ -141,7 +156,8 @@ export default function SDR() {
             ul.replaceWith(wrapper);
         });
 
-        const htmlContent = htmlBlocks.length > 0 ? htmlBlocks.join("") : clonedSummary.innerHTML;
+        const htmlContent =
+        htmlBlocks.length > 0 ? htmlBlocks.join("") : clonedSummary.innerHTML;
         const plainText = plainLines.join("\n\n");
 
         const clipboardItem = new ClipboardItem({
@@ -237,7 +253,7 @@ export default function SDR() {
                                             }
                                         />
 
-                                        <span className={styles.routeSeparator}>: </span>
+                                        <span className={styles.routeSeparator}>:</span>
 
                                         <input
                                             type="text"
@@ -272,11 +288,25 @@ export default function SDR() {
                         list.
                     </p>
 
+                    <form onSubmit={handleAddDriverSubmit} className={styles.addDriverForm}>
+                        <input
+                            type="text"
+                            placeholder="New driver (e.g. A. Taylor)"
+                            className={`${styles.input} ${styles.addDriverInput}`}
+                            value={driverNameInput}
+                            onChange={(e) => setDriverNameInput(e.target.value)}
+                            required
+                        />
+                        <button type="submit" className={styles.button}>
+                            Add Driver
+                        </button>
+                    </form>
+
                     <ul className={styles.driversList}>
                         {driversList.map((driverName) => {
                             const isDragging = draggingDriver === driverName;
                             return (
-                                    <li
+                                <li
                                     key={driverName}
                                     draggable
                                     onDragStart={(e) => handleDragStart(e, driverName)}

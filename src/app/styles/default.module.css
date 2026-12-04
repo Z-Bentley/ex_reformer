@@ -1241,6 +1241,17 @@
   margin-bottom: 16px;
 }
 
+.addDriverForm {
+  display: flex;
+  gap: 8px;
+  margin-bottom: 14px;
+}
+
+.addDriverInput {
+  flex: 1;
+  width: auto;
+}
+
 @media (max-width: 768px) {
   .sdrWorkspace {
     grid-template-columns: 1fr;
