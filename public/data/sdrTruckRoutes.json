@@ -2,39 +2,39 @@
   "Routes": [
     {
       "Route": "CVG53 / LUK60 / CVG09 / CVG44 / CVG70",
-      "DefaultDriver": "J. McNulty"
+      "DefaultDriver": "Jim McNulty"
     },
     {
       "Route": "LUK51 / PUD550",
-      "DefaultDriver": "T. Downs"
+      "DefaultDriver": "Thomas Downs"
     },
     {
       "Route": "LUK59",
-      "DefaultDriver": "T. Poole"
+      "DefaultDriver": "Tim Poole"
     },
     {
       "Route": "HAO59",
-      "DefaultDriver": "M. Diallo"
+      "DefaultDriver": "Mamadou Diallo"
     },
     {
       "Route": "FFT59",
-      "DefaultDriver": "B. Perry"
+      "DefaultDriver": "Brad Perry"
     },
     {
       "Route": "AXV59",
-      "DefaultDriver": "M. Pernell"
+      "DefaultDriver": "Mike Pernell"
     },
     {
       "Route": "CVG59 / PUD706",
-      "DefaultDriver": "D. Jones"
+      "DefaultDriver": "Daved Jones"
     },
     {
       "Route": "CVG52 / PUD548",
-      "DefaultDriver": "F. Klein"
+      "DefaultDriver": "Fred Klein"
     },
     {
       "Route": "IF184 / IF284",
-      "DefaultDriver": "S. Peterson"
+      "DefaultDriver": "Scott Peterson"
     },
     {
       "Route": "IF997 / IF897",
@@ -46,36 +46,36 @@
     },
     {
       "Route": "IF015 / IF014",
-      "DefaultDriver": "D. Walker-Edmondson"
+      "DefaultDriver": "Devon Walker-Edmondson"
     }
   ],
   "Drivers": [
     {
-      "Name": "J. McNulty"
+      "Name": "Jim McNulty"
     },
     {
-      "Name": "T. Downs"
+      "Name": "Thomas Downs"
     },
     {
-      "Name": "T. Poole"
+      "Name": "Tim Poole"
     },
     {
-      "Name": "M. Diallo"
+      "Name": "Mamadou Diallo"
     },
     {
-      "Name": "B. Perry"
+      "Name": "Brad Perry"
     },
     {
-      "Name": "M. Pernell"
+      "Name": "Mike Pernell"
     },
     {
-      "Name": "D. Jones"
+      "Name": "Daved Jones"
     },
     {
-      "Name": "F. Klein"
+      "Name": "Fred Klein"
     },
     {
-      "Name": "S. Peterson"
+      "Name": "Scott Peterson"
     },
     {
       "Name": "J. Bedinghaus"
@@ -84,7 +84,19 @@
       "Name": "M. Fugman"
     },
     {
-      "Name": "D. Walker-Edmondson"
+      "Name": "Zach Schofield"
+    },
+    {
+      "Name": "Dwayne Heaverin"
+    },
+    {
+      "Name": "Paul Cary"
+    },
+    {
+      "Name": "Jason Dixon"
+    },
+    {
+      "Name": "Devon Walker-Edmondson"
     }
   ]
 }
