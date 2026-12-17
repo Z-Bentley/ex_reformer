@@ -4,16 +4,16 @@ import { useState, useEffect } from "react";
 import styles from "../styles/default.module.css";
 import * as excel from "../excel";
 
-import Unscheduled from "./Unscheduled";
-import LocalSortPlan from "./LocalSortPlan";
-import RootCauseOfDelay from "./RootCauseOfDelay";
-import OutboundTruckRoutes from "./OutboundTruckRoutes";
-import OtherSummaryComments from "./OtherSummaryComments";
-import InboundTruckRoutes from "./InboundTruckRoutes";
-import LocalSortBlock from "./LocalSortBlock";
-import FlightSummary from "./FlightSummary";
-import StatScanTable from "./StatScanTable";
-import Comments from "./Comments";
+import Unscheduled from "./flight/Unscheduled";
+import LocalSortPlan from "./flight/LocalSortPlan";
+import RootCauseOfDelay from "./flight/RootCauseOfDelay";
+import OutboundTruckRoutes from "./flight/OutboundTruckRoutes";
+import OtherSummaryComments from "./flight/OtherSummaryComments";
+import InboundTruckRoutes from "./flight/InboundTruckRoutes";
+import LocalSortBlock from "./flight/LocalSortBlock";
+import FlightSummary from "./flight/FlightSummary";
+import StatScanTable from "./flight/StatScanTable";
+import Comments from "./flight/Comments";
 
 import flight1460 from "../../../public/data/flight1460.json";
 import flight1451 from "../../../public/data/flight1451.json";

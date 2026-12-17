@@ -1,8 +1,8 @@
 "use client"
 
 import React, { useState } from 'react'
-import styles from "../styles/default.module.css";
-import * as excel from "../excel";
+import styles from "../../styles/default.module.css";
+import * as excel from "../../excel";
 
 export default function InputTimeBox() {
     const [timeValue, setTimeValue] = useState("")

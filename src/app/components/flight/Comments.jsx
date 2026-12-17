@@ -1,5 +1,5 @@
 import React, { useState } from 'react'
-import styles from "../styles/default.module.css";
+import styles from "../../styles/default.module.css";
 
 export default function Comments() {
     const [scanText, setScanText] = useState(`Stat scans if needed:

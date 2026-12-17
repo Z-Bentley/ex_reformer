@@ -1,10 +1,10 @@
 "use client";
 
-import styles from "../styles/default.module.css";
-import YesNoDropdown from "./YesNoDropdown";
-import * as excel from "../excel";
+import styles from "../../styles/default.module.css";
+import YesNoDropdown from "../ui/YesNoDropdown";
+import * as excel from "../../excel";
 import { useState } from "react";
-import InputTimeBox from "./InputTimeBox";
+import InputTimeBox from "../ui/InputTimeBox";
 
 export default function FlightSummary({
     inputValue,

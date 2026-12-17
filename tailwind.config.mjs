@@ -9,6 +9,7 @@ export default {
   theme: {
   	extend: {
   		colors: {
+			neon: '#1aff6a', 
   			background: 'hsl(var(--background))',
   			foreground: 'hsl(var(--foreground))',
   			card: {
@@ -50,6 +51,10 @@ export default {
   				'5': 'hsl(var(--chart-5))'
   			}
   		},
+		boxShadow: {                    // ← add
+			'neon-hover': '0 4px 14px rgba(0,0,0,0.35), 0 0 10px rgba(26,255,106,0.12)',
+			'neon-focus': '0 0 0 3px rgba(26,255,106,0.18), 0 0 12px rgba(26,255,106,0.15)',
+		},
   		borderRadius: {
   			lg: 'var(--radius)',
   			md: 'calc(var(--radius) - 2px)',

@@ -1,5 +1,5 @@
 import React from 'react'
-import styles from "../styles/default.module.css";
+import styles from "../../styles/default.module.css";
 
 export default function StatScanTable({
     onInputChange

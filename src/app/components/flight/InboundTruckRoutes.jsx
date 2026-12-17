@@ -1,7 +1,7 @@
 "use client"
 import { Button } from "@/components/ui/button";
-import styles from "../styles/default.module.css";
-import * as excel from "../excel";
+import styles from "../../styles/default.module.css";
+import * as excel from "../../excel";
 import { useState } from "react";
 
 export default function InboundTruckRoutes({

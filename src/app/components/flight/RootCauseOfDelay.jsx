@@ -1,6 +1,6 @@
 "use client";
 
-import styles from "../styles/default.module.css";
+import styles from "../../styles/default.module.css";
 
 export default function RootCauseOfDelay({
     inputValue,
